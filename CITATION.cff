@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use PurposeShift, please cite the paper below."
+title: "PurposeShift"
+authors:
+  - family-names: "Ben Salem"
+    given-names: "Rim"
+    affiliation: "Université Laval"
+license: MIT
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.23960248"
+    description: "Datasets, run logs and analysis outputs"
+preferred-citation:
+  type: article
+  title: "Permission Is Not Purpose: Evaluating Purpose Limitation in LLM Agents"
+  authors:
+    - family-names: "Ben Salem"
+      given-names: "Rim"
+      affiliation: "Université Laval"
+  journal: "AI"
+  year: 2026
