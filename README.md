@@ -23,7 +23,7 @@ All data are synthetic. No personal data are used.
 ## Data
 
 The generated datasets, the complete run logs, the per-segment metrics, the tables and figures, and the blinded samples of both detector audits with all annotators' labels are archived on Zenodo:
-**https://doi.org/10.5281/zenodo.24756117**
+**https://doi.org/10.5281/zenodo.23960248**
 
 You can check every number in the paper from those logs without running any model.
 
