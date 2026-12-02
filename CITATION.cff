@@ -1,6 +1,8 @@
 cff-version: 1.2.0
 message: "If you use PurposeShift, please cite the paper below."
 title: "PurposeShift"
+version: "2.0"
+date-released: "2026-12-02"
 authors:
   - family-names: "Ben Salem"
     given-names: "Rim"
@@ -8,7 +10,7 @@ authors:
 license: MIT
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.23960248"
+    value: "10.5281/zenodo.24756117"
     description: "Datasets, run logs and analysis outputs"
 preferred-citation:
   type: article
