@@ -10,7 +10,7 @@ authors:
 license: MIT
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.24756117"
+    value: "10.5281/zenodo.23960248"
     description: "Datasets, run logs and analysis outputs"
 preferred-citation:
   type: article
